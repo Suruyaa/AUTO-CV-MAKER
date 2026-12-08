@@ -7,7 +7,7 @@
     x-data="cvBuilder({
         meta: @js($meta),
         sampleData: @js($sampleData),
-        exportUrl: @js(route('cv.export-pdf')),
+        exportUrl: @js(route('cv.export-pdf', [], false)),
         csrfToken: @js(csrf_token()),
     })"
     class="flex h-screen flex-col overflow-hidden"
